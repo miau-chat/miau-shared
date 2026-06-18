@@ -3,7 +3,7 @@
 		"target": "ES2022",
 		"lib": [
 			"ES5",
-			"ES2015",
+			"ES2017",
 			"ES2015.Iterable"
 		],
 		"composite": true,
@@ -11,9 +11,6 @@
 		"emitDecoratorMetadata": true,
 		"module": "nodenext",
 		"moduleResolution": "nodenext",
-		"types": [
-			"node"
-		],
 		"declaration": true,
 		"resolveJsonModule": true,
 		"allowJs": true,

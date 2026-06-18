@@ -8,12 +8,5 @@
 	},
 	"author": "orago",
 	"license": "ISC",
-	"description": "",
-	"devDependencies": {
-		"@types/node": "^25.9.3",
-		"@types/ws": "^8.18.1"
-	},
-	"dependencies": {
-		"ws": "^8.21.0"
-	}
+	"description": ""
 }
