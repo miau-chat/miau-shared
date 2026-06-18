@@ -1,4 +1,5 @@
 import { PacketOf, InboundPacket, OutboundPacket } from "./packets.js";
+import { inbound_schemas, outbound_schemas } from "./schemas.js";
 import { SanitySchema } from "./util/schema.js";
 
 export class PacketFormatter {

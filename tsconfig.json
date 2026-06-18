@@ -18,7 +18,8 @@
 		"resolveJsonModule": true,
 		"allowJs": true,
 		"outDir": "./dist/",
-		"rootDir": "./src/",
+		"rootDir": "./",
+		"noEmit": true,
 		"removeComments": true,
 		"allowSyntheticDefaultImports": true,
 		"forceConsistentCasingInFileNames": true,
@@ -31,7 +32,12 @@
 		]
 	},
 	"include": [
-		"src"
+		"src",
+		"util",
+		"format.ts",
+		"index.ts",
+		"packets.ts",
+		"schemas.ts"
 	],
 	"exclude": [
 		"node_modules"
